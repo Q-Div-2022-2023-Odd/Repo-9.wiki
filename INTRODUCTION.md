@@ -1,0 +1,11 @@
+# INTRODUCTION
+ 
+
+## TEAM INFORMATION ;
+
+|**SI.NO**| **STUDENT ROLL NO**.| **STUDENT NAME** | **STUDENT USN** |
+|---------|---------------------|------------------|-----------------|
+| 01.| 1714 | SURAJ S PAWAR | 01FE22BEE065 |
+| 02. | 1747 | ROHIT R MANDALOLLU | 01FE22BEC257 |
+| 03. | 1750 | MANTESH S BIRADAR | 01FE22BEC260 |
+| 04. | 1759 | ABHISHEK A JOSHI | 01FE22BEC253 |
