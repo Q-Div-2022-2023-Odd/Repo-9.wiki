@@ -1,1 +1,3 @@
-PROBLEM DEFINATION HNFIKJBVUGK
+PROBLEM DEFINATION
+
+Design a semiautomatic thresher machine 
