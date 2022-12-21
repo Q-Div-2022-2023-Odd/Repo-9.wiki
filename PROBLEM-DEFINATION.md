@@ -33,3 +33,18 @@
 |  03.   |  Cast of Machine should be build with minimum budget|
 |  04.| Quantity of grains in one cycle | Minimum of 50gms in 5 minutes |
 |  05.| 
+## 1.3 Identifying Client's Objectives
+
+_Step 1: Prepare a list of design objectives_
+
+                           |Table 3: Objectives identified |
+|SI>NO|         Objectives        |
+|-----|---------------------------|
+| 01. | Machine should be semi automatic.|
+| 02. | Machine should be portable |
+| 03. | Machine should be hygienic.|
+| 04.| Machine should be user friendly|
+| 05. | Machine should have 1 compartment |
+
+## Problem definition version 1.1:- 
+ 
