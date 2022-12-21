@@ -1,7 +1,5 @@
-# INTRODUCTION
- 
+ # INTRODUCTION
 
-## TEAM INFORMATION ;
 
 |**SI.NO**| **STUDENT ROLL NO**.| **STUDENT NAME** | **STUDENT USN** |
 |---------|---------------------|------------------|-----------------|
