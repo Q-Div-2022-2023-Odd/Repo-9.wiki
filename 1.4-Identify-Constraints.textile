@@ -1,0 +1,17 @@
+Sl no  > > > > > > Constraints
+***
+
+1.      Machine should be less than 3kg
+
+***
+2.      Dimensions 2cubic ft
+***
+3.      Cost of the machine should be within 4000RS
+***
+4.      The machine should work for 3hrs continuously
+***
+5.      Rate of production should be 100gms per cycle
+***
+6.      It can harvest upto 4 varieties of grains
+***
+7.      It must be made of non toxic material
