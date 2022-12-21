@@ -38,4 +38,5 @@ The threshing mechanism, which separates the grain from the stalks, consists mai
 Table 1.Information collected by various sources.
 |SI.NO|COMPONENTS OR PARTS USED|MECHANISM/WORKING PRINCIPLE|LINKS OF  WEBSITES OF COMPONENTS  USED|
 |-----|------------------------|---------------------------|--------------------------------------| 
-|01.|Convyer Belt|For transformation of grains|https://www.iqsdirectory.com/articles/conveyor-belts/rubber-conveyor-belt-material.jpg|                                                                                                   
+|01.|Convyer Belt|For transformation of grains|https://www.iqsdirectory.com/articles/conveyor-belts/rubber-conveyor-belt-material.jpg|
+|02.|Loop type|Removes grains from harvested crops|hgjyfgy4|                                                                                                   
