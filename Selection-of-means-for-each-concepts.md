@@ -8,5 +8,3 @@
 |Power source | Adapter | Battery | Solar | Adapter
 |Waste Removal Device | Squaremesh screen | Fan | Moter Wind Blow | Rectangular Mesh
 Motors | Stepper motor | Servo motor | Series AC Motor | DC Motor
-Overloading Alert | IR sensors | Alaram | LED Light | LED Light
-Packing Device | Poly bags | Foil sealed bags | Papper bags | Envelops
