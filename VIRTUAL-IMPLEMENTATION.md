@@ -60,6 +60,7 @@
 |22|Adapter| 01|
 |23|LED bulbs|04| 
 |24|Hollow cylinder|02| PVC material|Fold bladesor Threshing and to h
-|25|Battery| | Li-ion cell(3-5V)
+|25|Battery| | Li-ion cell(3-5V)|
+
 
 
