@@ -10,7 +10,7 @@
 
 
 ## 03.Storing Grains box
-![3boyutlu-kutu-3d-box-igs-box-stp](https://user-images.githubusercontent.com/119658376/213653775-57a225cd-cd10-43f1-9c9c-104740ce9f2e.png)
+
 
 
 
