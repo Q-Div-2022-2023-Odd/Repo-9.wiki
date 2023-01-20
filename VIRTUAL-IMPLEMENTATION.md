@@ -1,23 +1,3 @@
- # 3D MODEL
-
-
-
-
-# FLOW CHART
-![IMG_20230119_231319](https://user-images.githubusercontent.com/119658376/213521430-83d0739d-c50a-4b9c-97ce-1c594bd00ce8.jpg)
-
-
-
-
-
-
-
-
-
-
-# CIRCUIT DIAGRAM
-![IMG_20230120_110615](https://user-images.githubusercontent.com/120171287/213624897-fe30808f-c94d-4d59-a357-f33b15ed44b2.png)
-
 
 
  # 3D MODEL
@@ -46,32 +26,32 @@
 
 # Billing of materials
 
-|Sl no|Name of material|Quantity|Cost|
-|-----|-----|-----|-----|
-|01|Foam sheet|5ft * 5ft|
-|02|Acrylic sheet|5ft * 5ft|
-|03|Arduino Mega 2560| 01|
-|04|IR sensor| 01|
+|Sl no|Name of material|Quantity|Material with which the part is made up of| Description of material
+|-----|-----|-----|-----|------|
+|01|Foam sheet|5ft * 5ft| Foam material| 
+|02|Acrylic sheet|5ft * 5ft| Acrylic material
+|03|Arduino board| 01|Arduino Mega 2560
+|04|IR sensor| 01| |
 |05|DC motor|04|
 |06|Stepper motor|02|
-|07|Cloth|3ft * 3ft|
-|08|Insulated wires| 20|
+|07|Cloth|3ft * 3ft| Fabric
+|08|Insulated wires| 20| Copper wires
 |09|Relay| 04|
-|10|5m bolts| 08|
-|11|8mm bolts| 06|
-|12|10mm bolts| 08|
-|13|5mm nut| 08|
-|14|8mm nut| 06|
-|15|10mm nut| 08|
-|16|Blades| 05|
-|17|Switch board| 01|
-|18|Conveyor belt| 2ft|
-|19|Screw driver| 01|
-|20|Cutting player| 01|
-|21|Threshing cylinders| 02|
+|10|5m bolts| 08| Stainless steel
+|11|8mm bolts| 06| Stainless steel
+|12|10mm bolts| 08| Stainless steel
+|13|5mm nut| 08| Stainless steel
+|14|8mm nut| 06| Stainless steel
+|15|10mm nut| 08| Stainless steel
+|16|Blades| 05| Iron
+|17|Switch board| 01| Plastic or wood
+|18|Conveyor belt| 2ft| Rubber sheet
+|19|Screw driver| 01| Stainless steel
+|20|Cutting player| 01| 
+|21|Threshing cylinders| 02| 
 |22|Adapter| 01|
-|23|LED bulbs|04|
-|24|Hollow cylinder|02|
-
+|23|LED bulbs|04| 
+|24|Hollow cylinder|02| PVC material|Fold bladesor Threshing and to h
+|25|Battery| | Li-ion cell(3-5V)
 
 
