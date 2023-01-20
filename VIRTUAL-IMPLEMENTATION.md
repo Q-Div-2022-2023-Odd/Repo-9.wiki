@@ -12,6 +12,9 @@
 ## 03.Storing Grains box
 
 
+## Conveyor Belt
+
+![Screenshot (24)](https://user-images.githubusercontent.com/119956232/213654429-86c0a276-7ffc-487c-91e7-e8b45b046626.png)
 
 
 
