@@ -3,7 +3,7 @@
  # 3D MODEL
 
 ## 01.IR SENSOR
-![large](https://user-images.githubusercontent.com/119658376/213652714-05a72f85-4382-4b10-bb2e-668f774d0677.png)
+
 
 02.Threshing Cylinders
 ![IMG-20230120-WA0002](https://user-images.githubusercontent.com/119658376/213653382-50a4f0f5-100a-4146-8d87-586da7eb8403.jpg)
