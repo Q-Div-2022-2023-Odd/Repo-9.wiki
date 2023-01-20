@@ -15,5 +15,6 @@
 
 
 
-# CIRCUIT DIAGRAM 
-![IMG_20230119_224805](https://user-images.githubusercontent.com/120171287/213516849-100c37ef-7835-4e61-9a01-edb926539619.png)
+# CIRCUIT DIAGRAM
+![IMG_20230120_110615](https://user-images.githubusercontent.com/120171287/213624897-fe30808f-c94d-4d59-a357-f33b15ed44b2.png)
+
