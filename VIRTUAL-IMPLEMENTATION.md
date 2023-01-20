@@ -2,6 +2,10 @@
 
  # 3D MODEL
 
+## 01.IR SENSOR
+![large](https://user-images.githubusercontent.com/119658376/213652714-05a72f85-4382-4b10-bb2e-668f774d0677.png)
+
+
 
 
 
