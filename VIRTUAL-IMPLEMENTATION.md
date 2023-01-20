@@ -9,6 +9,10 @@
 ![IMG-20230120-WA0002](https://user-images.githubusercontent.com/119658376/213653382-50a4f0f5-100a-4146-8d87-586da7eb8403.jpg)
 
 
+## 03.Storing Grains box
+![3boyutlu-kutu-3d-box-igs-box-stp](https://user-images.githubusercontent.com/119658376/213653775-57a225cd-cd10-43f1-9c9c-104740ce9f2e.png)
+
+
 
 
 
