@@ -1,6 +1,6 @@
-Motor sizing for Threshing Machine.
+###  Motor sizing for Threshing Machine.
 
-  DC Motor 
+##   DC Motor 
 
 *   Mass of the body to hold(m)= 0.372kg 
 *   Diameter = 2.7
@@ -11,7 +11,7 @@ Motor sizing for Threshing Machine.
 * F = 0.372*9.81
 * F = 3.658N
 
-Now considering friction 
+# Now considering friction 
 * f=(COF)*m*g
 * f=0.3*3.658
 * f=1.09N
@@ -20,7 +20,7 @@ Now torque : f*(D/2)
  * T=1.09*2.7
  * T=2.96kg-cm
 
-## Now considering Factor of safety i.e., FOS=1.5
+ Now considering Factor of safety i.e., FOS=1.5
 * Final Torque = T*FOS
 * Final Torque=2.96*1.5
 * Final Torque=4.5
